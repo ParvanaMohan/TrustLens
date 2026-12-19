@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrustLens – Internship &amp; Job Offer Checker</title>
+<meta name="description" content="TrustLens checks internship and job offers, links and payment IDs, explains every red flag, and protects genuine offers from false alarms.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w">
+<div class="logo"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M7.8 10.6l2 2 3.6-3.8M20 20l-4.9-4.9"/></svg>TrustLens</div>
+<p>See through fake internships and job offers, without blocking the real ones.</p>
+<nav role="tablist" aria-label="Sections">
+<button class="on" data-t="check">Check an offer</button><button data-t="shot">Screenshot</button><button data-t="pay">Link &amp; payment</button><button data-t="alerts">Scam alerts</button><button data-t="rep">Report a scam</button><button data-t="learn">Learn</button>
+</nav></div></header>
+<main class="w">
+
+<section id="check" class="on">
+<div class="card">
+<h2>Paste the offer, email or message</h2>
+<p class="mu">Works with English, Manglish, Hindi and Malayalam keywords. Nothing leaves your device; the analysis runs in your browser.</p>
+<label for="txt">Message text</label>
+<textarea id="txt" placeholder="Paste a WhatsApp message, email or offer letter text here…"></textarea>
+<div class="chips" aria-label="Try an example"><span class="mu">Try:</span>
+<button class="chip" data-s="0">Fake offer (fee)</button><button class="chip" data-s="1">Fake WFH (Manglish)</button><button class="chip" data-s="2">Genuine offer</button><button class="chip" data-s="3">Genuine campus drive</button></div>
+<div class="row"><button class="btn" id="go">Analyse</button><button class="btn s" id="clr">Clear</button></div>
+</div>
+<div id="out1" aria-live="polite"></div>
+</section>
+
+<section id="shot">
+<div class="card">
+<h2>Upload screenshots or offer letter images</h2>
+<p class="mu">Upload one or many screenshots or photos of an offer letter, WhatsApp chat, email or job post. TrustLens reads the text on your device (the image is not uploaded) and gives a full report. You can also paste an image with Ctrl+V.</p>
+<label for="sf">Images (PNG, JPG, WebP). Select several at once, or add more later, up to 8.</label>
+<input id="sf" type="file" accept="image/*" multiple>
+<div class="thumbs" id="thumbs"></div>
+<label for="sl">Language in the image</label>
+<select id="sl"><option value="eng">English</option><option value="eng+hin">English + Hindi</option><option value="eng+mal">English + Malayalam</option></select>
+<div class="row"><button class="btn" id="sgo">Read and analyse all</button><button class="btn s" id="sclr">Clear all</button><span class="mu" id="sstat" role="status"></span></div>
+<div id="stwrap" style="display:none"><label for="st">Text found in the image (fix any mistakes, then analyse again)</label><textarea id="st"></textarea><button class="btn s" id="sa">Analyse edited text</button></div>
+</div>
+<div id="out4" aria-live="polite"></div>
+</section>
+
+<section id="pay">
+<div class="card">
+<h2>Check a link, website or UPI ID</h2>
+<p class="mu">Paste a job or internship link, an "apply" or offer-letter link, a company website, or a UPI ID (name@bank). Run this before you apply, pay or enter any details. If someone asks you to pay a UPI ID for a job, treat it as a scam until proven otherwise.</p>
+<label for="pv">Link or UPI ID</label>
+<input id="pv" placeholder="e.g. https://tcs-careers-apply.top/pay-registration or internfee.hr@ybl" autocomplete="off">
+<label for="pt">Optional: paste the text from that page for a deeper check</label>
+<textarea id="pt" style="min-height:90px" placeholder="Copy the job description or message shown on the page."></textarea>
+<div class="chips"><span class="mu">Try:</span><button class="chip" data-p="https://tcs-careers-apply.top/pay-registration">Fake careers link</button><button class="chip" data-p="https://forms.gle/abc123XYZ">Google form</button><button class="chip" data-p="https://bit.ly/3xJobNow">bit.ly link</button><button class="chip" data-p="https://www.infosys.com/careers">infosys.com/careers</button><button class="chip" data-p="internfee.hr@ybl">UPI ID</button></div>
+<button class="btn" id="pgo">Check</button>
+</div>
+<div id="out2" aria-live="polite"></div>
+</section>
+
+<section id="alerts">
+<div class="card">
+<h2>Reported scams</h2>
+<p class="mu">UPI IDs, phone numbers, emails, websites and messages reported as scams. Every check in TrustLens also compares against this list and warns you on a match.</p>
+<p class="mu"><b>Honest note:</b> entries marked demo are examples for this prototype. Reports you add in the Report tab are saved in this browser only. Sharing reports between students needs an online database.</p>
+<label for="af">Search</label>
+<input id="af" placeholder="Search a UPI ID, number, email, website or words" autocomplete="off">
+<div id="al"></div>
+</div>
+</section>
+
+<section id="rep">
+<div class="card">
+<h2>Report a scam and get a complaint draft</h2>
+<p class="mu">Fill what you know. TrustLens creates a ready-to-use complaint draft. Nothing is sent anywhere.</p>
+<label for="rk">What happened?</label>
+<select id="rk"><option>I paid money</option><option>I shared personal documents</option><option>I clicked a suspicious link</option><option>I only received the message</option></select>
+<label for="rd">Date and time</label><input id="rd" type="datetime-local">
+<label for="ra">Amount lost (₹), if any</label><input id="ra" inputmode="numeric" placeholder="0">
+<label for="ru">Scammer's UPI ID, phone, email or link</label><input id="ru" placeholder="e.g. internfee.hr@ybl, +91…, link">
+<label for="rt">What did they say or do?</label><textarea id="rt" style="min-height:100px" placeholder="Describe briefly, in order."></textarea>
+<label><input type="checkbox" id="rs" style="width:auto" checked> Add this to the Scam alerts list (saved on this device)</label>
+<button class="btn" id="rg">Create complaint draft</button>
+</div>
+<div id="out3"></div>
+</section>
+
+<section id="learn">
+<div class="grid">
+<div class="card"><h3>Real offers never…</h3><ul><li>Ask you to pay a registration, training, kit or security fee.</li><li>Ask for OTP, card number, UPI PIN or passwords.</li><li>Select you without any interview or assessment.</li></ul></div>
+<div class="card"><h3>Before you trust an offer</h3><ul><li>Open the company's careers page yourself (type the address, don't tap the link).</li><li>Check the sender's email ends with the company's official domain.</li><li>Search the company name plus "careers" and find the same role there.</li></ul></div>
+<div class="card"><h3>Safer places to find work</h3><ul><li>Official company careers pages</li><li>National Career Service portal (ncs.gov.in)</li><li>Well-known job platforms, after you check the employer yourself</li></ul></div>
+</div>
+<div class="card"><h3>How TrustLens avoids false alarms</h3>
+<ul><li>It scores both warning signs <b>and</b> trust signs (official email domain, real interview process, "no fee" statements, concrete job details).</li><li>A message can only be called a <b>Likely scam</b> if it has a hard red flag such as a fee demand, a request for OTP/PIN, or a look-alike domain.</li><li>Genuine-looking offers get <b>Looks legitimate</b> with the checks they passed, and every result shows its reasons so you can judge.</li></ul>
+<p class="mu">TrustLens is advisory. It cannot look up domain age or company registration offline; always confirm through official channels. The reported-scam list in this prototype is demo data plus reports saved on your device.</p></div>
+</section>
+</main>
+<footer>TrustLens · Prototype · Verdicts are advice, not proof.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
