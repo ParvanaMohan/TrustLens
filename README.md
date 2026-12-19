@@ -33,11 +33,11 @@ The project aims to encourage students to pause, examine warning signs, and inde
 
 ## Screenshots
 
-![TrustLens Offer Checker](Screenshots/checkoffer.png)                 ![TrustLens Screenshot Upload](Screenshots/uploadscreenshots.png)
+| ![TrustLens Offer Checker](Screenshots/checkoffer.png)            |     ![TrustLens Screenshot Upload](Screenshots/uploadscreenshots.png)   |
 
-![TrustLens Scam Detection](Screenshots/scam.png)                      ![TrustLens UPI Checker](Screenshots/upi.png)
+| ![TrustLens Scam Detection](Screenshots/scam.png)                 |     ![TrustLens UPI Checker](Screenshots/upi.png)                       |
 
-![TrustLens Report a Scam](Screenshots/reportscam.png)
+| ![TrustLens Report a Scam](Screenshots/reportscam.png)            |
 
 ## How It Works
 
