@@ -32,12 +32,13 @@ The project aims to encourage students to pause, examine warning signs, and inde
 - **Local Report History:** Saves analysis reports in the browser using LocalStorage.
 
 ## Screenshots
+|:---:|:---:|
+| <img src="Screenshots/checkoffer.png" width="400"> | <img src="Screenshots/uploadscreenshots.png" width="400"> |
+|:---:|:---:|
+| <img src="Screenshots/scam.png" width="400"> | <img src="Screenshots/upi.png" width="400"> |
+|:---:|:---:|
+| <img src="Screenshots/reportscam.png" width="400"> | |
 
-| ![TrustLens Offer Checker](Screenshots/checkoffer.png)            |     ![TrustLens Screenshot Upload](Screenshots/uploadscreenshots.png)   |
-
-| ![TrustLens Scam Detection](Screenshots/scam.png)                 |     ![TrustLens UPI Checker](Screenshots/upi.png)                       |
-
-| ![TrustLens Report a Scam](Screenshots/reportscam.png)            |
 
 ## How It Works
 
